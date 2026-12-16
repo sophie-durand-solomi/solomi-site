@@ -108,10 +108,13 @@ footer.pied{background:var(--petrole-900);color:var(--petrole-300);padding:64px 
   .wrap{padding:0 16px}
   nav{gap:16px;font-size:11px}
   header img{height:28px}
-  .hero{min-height:0;padding:40px 0 0}
-  .hero .texte{max-width:100%;padding-bottom:40px}
-  .hero .photo{position:relative;width:85%;height:380px;margin-left:auto}
+  .hero{min-height:0;padding:44px 0 0;display:flex;flex-direction:column}
+  .hero .wrap{order:1;width:100%}
+  .hero .texte{max-width:100%;padding-bottom:48px}
+  .hero .photo{order:2;position:relative;width:74%;height:330px;margin-left:auto;border-top-left-radius:150px}
+  .hero .photo img{transform:none;object-position:40% 25%}
   .arche{display:none}
+  .hero .arche-cadre{display:block;width:calc(74% + 10px);height:340px;border-top-left-radius:160px}
   .situations{grid-template-columns:1fr 1fr}
   .situations div:nth-child(2){border-right:0}
   .colonnes,.bio{grid-template-columns:1fr}
