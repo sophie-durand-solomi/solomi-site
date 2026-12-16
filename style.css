@@ -78,6 +78,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 
 /* colonnes à filet cuivré (objectifs, étapes) */
 .colonnes{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.colonnes.deux{grid-template-columns:repeat(2,1fr);gap:56px}
 .colonne{border-top:1.5px solid var(--cuivre-vif);padding-top:24px}
 .colonne .sur{display:block;margin-bottom:12px}
 .etape-num{font-family:var(--font-titre);font-size:48px;line-height:1;color:var(--cuivre-vif);margin-bottom:12px}
@@ -143,7 +144,7 @@ footer.pied{background:var(--petrole-900);color:var(--petrole-300);padding:64px 
   .hero .arche-cadre{display:block;width:calc(74% + 10px);height:340px;border-top-left-radius:160px}
   .situations{grid-template-columns:1fr 1fr}
   .situations div:nth-child(2){border-right:0}
-  .colonnes,.bio{grid-template-columns:1fr}
+  .colonnes,.colonnes.deux,.bio{grid-template-columns:1fr}
   .volte{width:110px}
   .iceberg{aspect-ratio:auto;background:none;margin:0 0 32px}
   .iceberg .z{position:static;width:auto;text-align:left;padding:22px 16px}
