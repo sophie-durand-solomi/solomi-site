@@ -89,7 +89,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 .hero-lap .wrap{position:relative}
 .plaque-lap{position:absolute;right:0;top:0;background:var(--sable-clair);padding:30px 38px 28px}
 .plaque-lap img{display:block;width:230px;height:auto}
-.hero-lap h1{max-width:28ch;text-wrap:wrap}
+.hero-lap h1{max-width:28ch;text-wrap:balance}
 .hero-lap .accroche{max-width:50ch}
 .ref-lap{gap:14px 30px}
 .l-afklm{height:24px;filter:brightness(0) invert(1)}
