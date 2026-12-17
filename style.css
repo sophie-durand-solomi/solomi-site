@@ -102,7 +102,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 .temoignages{background:var(--sable-100)}
 .temoignage{border-top:1px solid var(--filet);padding-top:20px}
 .guillemet{font-family:var(--font-titre);font-size:110px;line-height:.7;color:var(--cuivre-vif);height:48px}
-.temoignage .contexte{color:var(--petrole);margin-bottom:22px}
+.temoignage .contexte{color:var(--petrole-700);margin-bottom:22px}
 .temoignage p{font-size:16px}
 .temoignage p+p{margin-top:12px}
 .temoignage cite{display:block;margin-top:20px;font-family:var(--font-label);font-style:normal;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cuivre)}
