@@ -94,6 +94,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 .ref-lap{gap:14px 30px}
 .l-afklm{height:24px;filter:brightness(0) invert(1)}
 .l-en{height:24px}
+.l-am{height:34px}
 .ref-nom{font-family:var(--font-titre);font-weight:500;font-size:17px;color:var(--sable-clair);opacity:.75}
 .ref-noms{display:flex;flex-wrap:wrap;gap:8px 30px;font-family:var(--font-titre);font-weight:500;font-size:18px;color:var(--sable-clair);opacity:.8}
 .vignette{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;margin:0 0 20px;background:var(--petrole-900)}
