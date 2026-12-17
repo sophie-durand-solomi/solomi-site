@@ -83,6 +83,9 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 .colonne .sur{display:block;margin-bottom:12px}
 .etape-num{font-family:var(--font-titre);font-size:48px;line-height:1;color:var(--cuivre-vif);margin-bottom:12px}
 .fond-sable{background:var(--sable-100)}
+.lap{padding-top:0}
+.lap .wrap{border-top:1px solid var(--filet);padding-top:72px}
+.lien-ext{display:inline-block;margin:14px 0 0 22px;color:var(--petrole-700)}
 .palo{margin-top:36px;font-family:var(--font-titre);font-size:22px;color:var(--petrole-700);max-width:50ch}
 
 /* iceberg */
