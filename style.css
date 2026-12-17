@@ -92,7 +92,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 .hero-lap h1{max-width:23ch}
 .hero-lap .accroche{max-width:50ch}
 .ref-lap{gap:14px 30px}
-.ref-lap .l-af{height:15px}
+.l-afklm{height:24px;filter:brightness(0) invert(1)}
 .l-en{height:24px}
 .ref-nom{font-family:var(--font-titre);font-weight:500;font-size:17px;color:var(--sable-clair);opacity:.75}
 .ref-noms{display:flex;flex-wrap:wrap;gap:8px 30px;font-family:var(--font-titre);font-weight:500;font-size:18px;color:var(--sable-clair);opacity:.8}
