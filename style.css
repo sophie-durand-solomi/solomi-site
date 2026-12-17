@@ -45,7 +45,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 /* hero : photo collée à droite et en bas, arche à pan arrondi, enfilade d'arches au trait doublé */
 .hero{--pw:min(36%,470px);background:var(--petrole-900);color:var(--sable-clair);position:relative;overflow:hidden;min-height:600px;padding:56px 0 110px}
 .hero .texte{max-width:52%}
-.hero h1{font-size:clamp(31px,4vw,46px);color:var(--sable-clair);margin:18px 0 0;max-width:19ch}
+.hero h1{font-size:clamp(31px,4vw,46px);color:var(--sable-clair);margin:18px 0 0;max-width:19ch;text-wrap:balance}
 .hero .sur{color:var(--cuivre-clair)}
 .devise{font-family:var(--font-label);font-weight:500;letter-spacing:.32em;font-size:12px;color:var(--cuivre-clair);margin-bottom:40px}
 .hero .photo{position:absolute;right:0;bottom:0;width:var(--pw);height:84%;border-top-left-radius:200px;overflow:hidden;z-index:1}
