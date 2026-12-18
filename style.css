@@ -74,6 +74,7 @@ nav a:hover,nav a[aria-current]{color:var(--sable-clair)}
 .situations{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--filet);border-bottom:1px solid var(--filet);margin:8px 0 40px}
 .situations div{padding:24px 20px;border-right:1px solid var(--filet);font-family:var(--font-titre);font-size:20px;line-height:1.3;color:var(--petrole-700)}
 .situations div:last-child{border-right:0}
+.situations.trois{grid-template-columns:repeat(3,1fr)}
 .situations small{display:block;font-family:var(--font-label);font-weight:700;font-size:11px;letter-spacing:.2em;color:var(--cuivre);margin-bottom:8px}
 
 /* colonnes à filet cuivré (objectifs, étapes) */
@@ -177,6 +178,9 @@ footer.pied{background:var(--petrole-900);color:var(--petrole-300);padding:64px 
   .hero .arche-cadre{display:block;width:calc(74% + 10px);height:340px;border-top-left-radius:160px}
   .situations{grid-template-columns:1fr 1fr}
   .situations div:nth-child(2){border-right:0}
+  .situations.trois{grid-template-columns:1fr}
+  .situations.trois div{border-right:0;border-bottom:1px solid var(--filet)}
+  .situations.trois div:last-child{border-bottom:0}
   .colonnes,.colonnes.deux,.bio{grid-template-columns:1fr}
   .volte{width:110px}
   .iceberg{aspect-ratio:auto;background:none;margin:0 0 32px}
